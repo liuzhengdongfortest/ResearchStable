@@ -1,0 +1,4 @@
+interface:
+  display_name: "RS Probe"
+  short_description: "Run minimal validation probes."
+  default_prompt: "Use $rs-probe to validate a research direction with a minimal experiment or benchmark."

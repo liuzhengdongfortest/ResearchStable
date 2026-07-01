@@ -1,0 +1,12 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "research-stable",
+  "version": "0.1.0",
+  "description": "ResearchStable single-goal long-running research workflow for Claude Code.",
+  "author": {
+    "name": "ResearchStable"
+  },
+  "skills": [
+    "./skills"
+  ]
+}

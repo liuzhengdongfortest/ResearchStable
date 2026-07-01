@@ -1,0 +1,6 @@
+.cs/
+.rs/
+node_modules/
+*.tgz
+package-lock.json
+.opencode/skills/.research-stable-installed.json

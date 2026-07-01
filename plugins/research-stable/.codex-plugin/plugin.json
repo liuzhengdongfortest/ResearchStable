@@ -1,0 +1,33 @@
+{
+  "name": "research-stable",
+  "version": "0.1.0",
+  "description": "ResearchStable single-goal long-running research workflow for Codex.",
+  "author": {
+    "name": "ResearchStable"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "research",
+    "skills",
+    "workflow",
+    "experiments"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "ResearchStable",
+    "shortDescription": "Long-running research workflow skills.",
+    "longDescription": "ResearchStable packages rs, rs-init, rs-explore, rs-probe, rs-synth, and rs-close as one installable Codex plugin for persistent single-goal research projects.",
+    "developerName": "ResearchStable",
+    "category": "Productivity",
+    "capabilities": [
+      "Research",
+      "Write",
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "Use $rs to orient this research project.",
+      "Use $rs-explore to advance the current direction.",
+      "Use $rs-probe to validate a research idea."
+    ]
+  }
+}

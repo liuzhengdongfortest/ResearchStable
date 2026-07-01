@@ -1,0 +1,17 @@
+{
+  "name": "research-stable",
+  "version": "0.1.0",
+  "skills": [
+    "rs",
+    "rs-init",
+    "rs-explore",
+    "rs-probe",
+    "rs-synth",
+    "rs-close"
+  ],
+  "agents": [
+    "codex",
+    "claude-code",
+    "opencode"
+  ]
+}

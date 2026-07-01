@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "researchstable-local",
+  "description": "Local ResearchStable plugin marketplace for long-running research workflow skills.",
+  "owner": {
+    "name": "ResearchStable"
+  },
+  "plugins": [
+    {
+      "name": "research-stable",
+      "source": "./plugins/research-stable",
+      "description": "ResearchStable long-running research workflow skills."
+    }
+  ]
+}

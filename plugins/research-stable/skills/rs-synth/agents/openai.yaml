@@ -1,0 +1,4 @@
+interface:
+  display_name: "RS Synth"
+  short_description: "Converge research state into next moves."
+  default_prompt: "Use $rs-synth to summarize current conclusions, route rankings, and next actions."

@@ -1,0 +1,20 @@
+{
+  "name": "researchstable-local",
+  "interface": {
+    "displayName": "Researchstable Local"
+  },
+  "plugins": [
+    {
+      "name": "research-stable",
+      "source": {
+        "source": "local",
+        "path": "./plugins/research-stable"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "ResearchStable"
+  short_description: "Guide the long-running research workflow."
+  default_prompt: "Use $rs to orient this ResearchStable project and choose the right next research skill."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "RS Init"
+  short_description: "Initialize a single-goal .rs workspace."
+  default_prompt: "Use $rs-init to create or repair the .rs research state for this project."

@@ -1,0 +1,17 @@
+{
+  "name": "research-stable-skills",
+  "version": "0.1.0",
+  "description": "Suite installer for ResearchStable SKILL.md skills.",
+  "license": "UNLICENSED",
+  "bin": {
+    "research-stable-skills": "./bin/research-stable-skills.mjs",
+    "rs-skills": "./bin/research-stable-skills.mjs"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "research-stable.skills.json",
+    "README.md",
+    "INSTALL.md"
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "RS Close"
+  short_description: "Archive a direction or research cycle."
+  default_prompt: "Use $rs-close to archive a route and distill durable research lessons."

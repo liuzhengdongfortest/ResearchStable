@@ -1,0 +1,4 @@
+interface:
+  display_name: "RS Explore"
+  short_description: "Advance research through the core loop."
+  default_prompt: "Use $rs-explore to discuss, investigate, form directions, and plan probes."
