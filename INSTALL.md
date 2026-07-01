@@ -18,37 +18,37 @@ For users who only want the skills and do not need platform-specific plugin meta
 Install all ResearchStable skills from GitHub:
 
 ```powershell
-npx github:OWNER/REPO install --agent '*' --scope project --yes
+npx github:liuzhengdongfortest/ResearchStable install --agent '*' --scope project --yes
 ```
 
 Install globally:
 
 ```powershell
-npx github:OWNER/REPO install --agent '*' --scope global --yes
+npx github:liuzhengdongfortest/ResearchStable install --agent '*' --scope global --yes
 ```
 
 Install for specific agents only:
 
 ```powershell
-npx github:OWNER/REPO install --agent claude-code,opencode --scope global --yes
+npx github:liuzhengdongfortest/ResearchStable install --agent claude-code,opencode --scope global --yes
 ```
 
 List available skills before installing:
 
 ```powershell
-npx github:OWNER/REPO list
+npx github:liuzhengdongfortest/ResearchStable list
 ```
 
 Upgrade installed ResearchStable skills. This also removes skills that used to be part of the suite but are no longer listed in `research-stable.skills.json`:
 
 ```powershell
-npx github:OWNER/REPO upgrade --agent '*' --scope global --yes
+npx github:liuzhengdongfortest/ResearchStable upgrade --agent '*' --scope global --yes
 ```
 
 Remove ResearchStable skills:
 
 ```powershell
-npx github:OWNER/REPO uninstall --agent '*' --scope global --yes
+npx github:liuzhengdongfortest/ResearchStable uninstall --agent '*' --scope global --yes
 ```
 
 Notes:
@@ -61,34 +61,32 @@ Notes:
 The generic npm `skills` CLI still works for ad hoc use:
 
 ```powershell
-npx skills add OWNER/REPO --all --copy
+npx skills add liuzhengdongfortest/ResearchStable --all --copy
 ```
 
-But it does not provide ResearchStable suite garbage collection, so prefer `npx github:OWNER/REPO ...` for installation, upgrade, and uninstall.
+But it does not provide ResearchStable suite garbage collection, so prefer `npx github:liuzhengdongfortest/ResearchStable ...` for installation, upgrade, and uninstall.
 
 ## Install From GitHub
-
-Replace `OWNER/REPO` with the actual GitHub repository, for example `your-name/ResearchStable`.
 
 Codex can install from the GitHub marketplace:
 
 ```powershell
-codex plugin marketplace add OWNER/REPO --ref main --sparse marketplace.json --sparse plugins/research-stable
+codex plugin marketplace add liuzhengdongfortest/ResearchStable --ref main --sparse marketplace.json --sparse plugins/research-stable
 codex plugin add research-stable@researchstable-local
 ```
 
 Claude Code can install from the GitHub marketplace:
 
 ```powershell
-claude plugin marketplace add OWNER/REPO --sparse .claude-plugin plugins
+claude plugin marketplace add liuzhengdongfortest/ResearchStable --sparse .claude-plugin plugins
 claude plugin install research-stable@researchstable-local
 ```
 
 OpenCode uses native skill directories, so install by cloning the repository first:
 
 ```powershell
-git clone https://github.com/OWNER/REPO.git
-cd REPO
+git clone https://github.com/liuzhengdongfortest/ResearchStable.git
+cd ResearchStable
 powershell -ExecutionPolicy Bypass -File .\scripts\manage-opencode-skills.ps1 -Action Install -Scope Global
 ```
 

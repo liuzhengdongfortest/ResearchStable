@@ -18,10 +18,8 @@ It is built for research programs where the goal is not to produce polished pape
 Install the full suite with garbage collection for stale skills:
 
 ```powershell
-npx github:OWNER/REPO install --agent '*' --scope global --yes
+npx github:liuzhengdongfortest/ResearchStable install --agent '*' --scope global --yes
 ```
-
-Replace `OWNER/REPO` with this repository, for example `your-name/ResearchStable`.
 
 See [INSTALL.md](./INSTALL.md) for Codex plugin, Claude Code plugin, OpenCode, and suite installer options.
 
